@@ -1,0 +1,15 @@
+# Dependencies & Build Output
+node_modules/
+dist/
+.wrangler/
+
+# Environment & Local Files
+.env
+.env.*
+*.local
+.DS_Store
+
+# Local Extraction & Verification Artifacts (kept locally, excluded from deploy repo)
+_reference/
+_actual/
+scripts/
